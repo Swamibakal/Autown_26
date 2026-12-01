@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/info_dialogs.dart';
 
 /// Registration fees + filterable list of presentations, competitions and workshops.
 class EventsSection extends StatefulWidget {
@@ -188,6 +189,22 @@ class _EventCard extends StatelessWidget {
           ),
         ]),
         const SizedBox(height: 16),
+        if (event['details'] != null) ...[
+          SizedBox(
+            width: double.infinity,
+            child: OutlinedButton.icon(
+              style: OutlinedButton.styleFrom(
+                foregroundColor: color,
+                side: BorderSide(color: color),
+                padding: const EdgeInsets.symmetric(vertical: 14),
+              ),
+              onPressed: () => showEventDetails(context, event, onRegister: open ? () => onRegister(event['id']) : null),
+              icon: const Icon(Icons.info_outline, size: 18),
+              label: const Text('Details & rules'),
+            ),
+          ),
+          const SizedBox(height: 10),
+        ],
         SizedBox(
           width: double.infinity,
           child: FilledButton(

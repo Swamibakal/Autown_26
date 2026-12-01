@@ -12,9 +12,12 @@ List<Json> listOf(dynamic v) => v == null ? <Json>[] : (v as List).cast<Json>();
 
 bool isMobile(BuildContext context) => MediaQuery.sizeOf(context).width < 820;
 
+/// Opens a web link, mailto:/tel: link, or a file on this site (e.g. "docs/rulebook.pdf").
 Future<void> openUrl(String url) async {
   if (url.isEmpty) return;
-  await launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
+  final hasScheme = RegExp(r'^[a-zA-Z][a-zA-Z0-9+.-]*:').hasMatch(url);
+  final uri = hasScheme ? Uri.parse(url) : Uri.base.resolve(url);
+  await launchUrl(uri, mode: LaunchMode.externalApplication);
 }
 
 /// Maps icon names sent by the backend to Material icons.
@@ -43,6 +46,10 @@ IconData iconFor(String? name) {
     'shield': Icons.shield_outlined,
     'developer_board': Icons.developer_board_outlined,
     'badge': Icons.badge_outlined,
+    'picture_as_pdf': Icons.picture_as_pdf_outlined,
+    'upload_file': Icons.upload_file_outlined,
+    'description': Icons.description_outlined,
+    'open_in_new': Icons.open_in_new,
   };
   return icons[name] ?? Icons.auto_awesome_outlined;
 }

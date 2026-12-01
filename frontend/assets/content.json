@@ -71,42 +71,498 @@
     {
       "icon": "directions_car",
       "title": "Autonomous Systems",
-      "text": "Autonomous navigation, perception, sensor fusion, path planning, vehicle control, and collision avoidance."
+      "text": "Autonomous navigation, perception, sensor fusion, path planning, vehicle control, and collision avoidance.",
+      "topics": {
+        "note": "Participants are invited to present innovative research, projects, prototypes, tools, frameworks, and experimental studies in the following areas, including but not limited to:",
+        "groups": [
+          {
+            "title": "Autonomous Vehicles & Advanced Driver Assistance Systems (ADAS)",
+            "items": [
+              "Autonomous Emergency Braking and Collision Avoidance",
+              "Lane Detection, Lane Following and Lane Change Assistance",
+              "Adaptive Cruise Control and Intelligent Speed Assistance",
+              "Driver Monitoring, Drowsiness and Distraction Detection",
+              "Autonomous Parking and Low-Speed Maneuvering",
+              "Traffic Sign, Signal and Road Scene Recognition",
+              "Autonomous Driving in Unstructured, Heterogeneous and Off-Road Environments"
+            ]
+          },
+          {
+            "title": "Perception & Sensor Fusion",
+            "items": [
+              "Computer Vision and Deep Learning Based Perception",
+              "LiDAR-Based Perception and 3D Point-Cloud Processing",
+              "Radar-Based Object Detection and Tracking",
+              "Camera–LiDAR–Radar Sensor Fusion, Calibration and Alignment",
+              "Detection, Classification and Tracking of Vehicles, Pedestrians and Vulnerable Road Users",
+              "Semantic Segmentation and Scene Understanding",
+              "Uncertainty Estimation and Robust Perception in Adverse Weather and Lighting"
+            ]
+          },
+          {
+            "title": "Localization, Mapping & Navigation",
+            "items": [
+              "Simultaneous Localization and Mapping (SLAM)",
+              "GNSS, RTK-GNSS and IMU-Based Localization",
+              "Multi-Sensor Fusion for Localization",
+              "Visual Odometry and LiDAR Odometry",
+              "High-Definition Mapping and Map-Based Localization",
+              "Localization in GNSS-Denied Environments",
+              "Occupancy Grid Mapping and Semantic Mapping"
+            ]
+          },
+          {
+            "title": "Path Planning, Motion Control & Vehicle Dynamics",
+            "items": [
+              "Behavior and Trajectory Prediction of Surrounding Road Users",
+              "Path Planning and Trajectory Generation",
+              "Dynamic Obstacle Avoidance and Real-Time Motion Planning",
+              "Model Predictive Control (MPC) for Autonomous Systems",
+              "Lateral and Longitudinal Control, Vehicle Dynamics and Drive-by-Wire Systems",
+              "Risk-Aware and Uncertainty-Aware Trajectory Planning"
+            ]
+          },
+          {
+            "title": "AI/ML, Agentic AI & Intelligent Decision-Making",
+            "items": [
+              "Data-Efficient, Self-Supervised and Federated Learning for Autonomous Systems",
+              "End-to-End and Foundation-Model-Based Driving",
+              "Reinforcement and Imitation Learning for Navigation, Planning and Control",
+              "Agentic AI and Autonomous Decision-Making",
+              "Vision-Language Models, Generative AI and Natural-Language Task Planning for Robotics",
+              "Continual, Adaptive and Self-Improving Autonomous Systems"
+            ]
+          },
+          {
+            "title": "Connected & Cooperative Autonomous Systems",
+            "items": [
+              "V2X Communication (V2V, V2I, V2P and V2N)",
+              "Cooperative Perception and Shared Environmental Awareness",
+              "Connected and Cooperative Autonomous Driving and Intelligent Transportation Systems",
+              "Communication-Aware Path Planning and Decision-Making",
+              "Multi-Agent Coordination, Distributed Control and Networked Robotics"
+            ]
+          },
+          {
+            "title": "Safety, Simulation, Testing & Validation",
+            "items": [
+              "Functional Safety (ISO 26262) and Safety of the Intended Functionality (SOTIF, ISO 21448)",
+              "Scenario-Based Testing and Corner-Case Generation",
+              "Simulation, Digital Twins and Synthetic Data Generation",
+              "Sim-to-Real Transfer and Domain Adaptation",
+              "Hardware-in-the-Loop (HIL) and Software-in-the-Loop (SIL) Testing",
+              "Formal Verification and Runtime Safety Monitoring",
+              "Fault Detection, Redundancy and Fail-Operational Architectures",
+              "Datasets, Benchmarks and Evaluation Metrics for Autonomous Systems"
+            ]
+          },
+          {
+            "title": "Embedded Systems, Software & Edge AI",
+            "items": [
+              "Embedded and Real-Time Systems for Autonomous Platforms",
+              "ROS 2, AUTOSAR and Software Architectures for Autonomy",
+              "Edge AI, Model Compression and Hardware Acceleration (GPU, FPGA, NPU)",
+              "Middleware, Scheduling and Latency-Aware System Design",
+              "Energy-Efficient Computing and Power-Aware Autonomy"
+            ]
+          },
+          {
+            "title": "Beyond Road Vehicles: Aerial, Marine, Field & Industrial Robotics",
+            "items": [
+              "Unmanned Aerial Vehicles (UAVs) and Drone Autonomy",
+              "Marine Surface and Underwater Autonomous Vehicles",
+              "Agricultural, Mining and Field Robotics",
+              "Warehouse, Industrial and Autonomous Mobile Robots (AMRs)",
+              "Legged, Humanoid and Mobile Manipulation Systems",
+              "Space and Planetary Robotics"
+            ]
+          },
+          {
+            "title": "Trustworthy & Human-Centered Autonomy",
+            "items": [
+              "Cybersecurity of Autonomous Vehicles and V2X Networks",
+              "Adversarial Robustness and GNSS Spoofing/Jamming Resilience",
+              "Human–Machine Interaction, Takeover Requests and Trust in Automation",
+              "Explainable and Interpretable AI for Autonomous Decision-Making",
+              "Ethics, Regulation, Standards and Policy for Autonomous Systems"
+            ]
+          }
+        ],
+        "footnote": "The above topics are indicative and not exhaustive. Interdisciplinary, emerging, and novel contributions relevant to autonomous vehicles, robotics, AI/ML, intelligent mobility, embedded systems, safety and validation, and autonomous decision-making are strongly encouraged."
+      }
     },
     {
       "icon": "smart_toy",
       "title": "AI & Machine Learning",
-      "text": "AI-based perception, driver assistance, predictive maintenance, edge AI, and intelligent automotive decision-making."
+      "text": "AI-based perception, driver assistance, predictive maintenance, edge AI, and intelligent automotive decision-making.",
+      "topics": {
+        "note": "Problem statement: \"GPS-Denied Subterranean & Urban Reconnaissance, Rescue, and Dynamic Tracking\". In real-world tactical operations, disaster zones and subterranean infrastructure (e.g., collapsed tunnels, dense urban canyons, inside compromised structures), GPS signals are degraded or entirely unavailable. Autonomous ground vehicles (AGVs) operating in these environments must navigate safely, map uncharted terrain, detect life or points of interest, and track moving targets – relying strictly on onboard perception, sensor fusion and real-time path planning. Teams must design, build and deploy a fully autonomous-scale ground system capable of completing a multi-phase covert mission in a GPS-denied tactical arena.",
+        "groups": [
+          {
+            "title": "Suggested mission scenarios – Project",
+            "items": [
+              "Autonomous Navigation — Travel through a marked course from start to destination while obeying speed limits, stops, turns and route constraints.",
+              "GPS-Denied Search and Rescue — Navigate through an unfamiliar or partially mapped environment to identify a designated marker, object or simulated victim location.",
+              "Dynamic Obstacle Avoidance — Detect a moving obstacle or pedestrian surrogate, reduce speed or stop when necessary, and safely resume the mission.",
+              "Dynamic Target Tracking — Detect and maintain a safe following distance from a moving target while remaining within the defined track boundaries.",
+              "Manual Piloting Round — Demonstrate safe and precise manual operation of the vehicle through a defined manoeuvring task."
+            ]
+          },
+          {
+            "title": "Suggested topics – Poster",
+            "items": [
+              "AI-Enabled Intelligent Traffic Management and Urban Mobility Optimization — Using AI and real-time data to predict traffic patterns, optimise signal timing and reduce congestion.",
+              "Generative AI-Based Personalized Learning and Intelligent Academic Support Systems — Using Generative AI to create personalised learning content, adaptive learning pathways and intelligent academic assistance, with AI-driven tutoring, automated feedback, learning recommendations and continuous assessment.",
+              "Digital Twin and AI-Based Predictive Maintenance for Smart Manufacturing — Creating virtual replicas of industrial systems and using AI to monitor equipment health and performance, enabling early fault detection, failure prediction and optimised maintenance scheduling."
+            ]
+          }
+        ],
+        "footnote": "Proposed by Dr. Harish Kumar J R and Dr. Nilanjan Mukherjee."
+      }
     },
     {
       "icon": "security",
       "title": "Automotive Cybersecurity",
-      "text": "Security of ECUs, in-vehicle networks, connected vehicles, V2X systems, and EV charging infrastructure."
+      "text": "Security of ECUs, in-vehicle networks, connected vehicles, V2X systems, and EV charging infrastructure.",
+      "topics": {
+        "note": "Participants are invited to present innovative research, projects, prototypes, tools, frameworks and experimental work in the following areas, including but not limited to,",
+        "groups": [
+          {
+            "title": "Cybersecurity & Security Analytics",
+            "items": [
+              "Network Security, IDS/IPS & Traffic Analysis",
+              "SOC, Security Monitoring & Threat Hunting",
+              "Cyber Threat Intelligence & Security Analytics",
+              "Malware Analysis & Reverse Engineering",
+              "Vulnerability Assessment & Security Testing",
+              "Web, API, Cloud & Enterprise Security",
+              "Incident Response & Cyber Resilience"
+            ]
+          },
+          {
+            "title": "AI/ML Security",
+            "items": [
+              "AI/ML & Deep Learning Security",
+              "Adversarial Machine Learning & Model Robustness",
+              "Explainable & Trustworthy AI (XAI)",
+              "Generative AI & LLM Security",
+              "RAG, Prompt Injection & AI Application Security",
+              "Agentic AI & Autonomous System Security",
+              "Deepfake & Synthetic Media Detection",
+              "AI for Cybersecurity & Digital Forensics"
+            ]
+          },
+          {
+            "title": "Digital / Cyber & Device Forensics",
+            "items": [
+              "Digital, Computer & Mobile Forensics",
+              "Network, Memory & Distributed System Forensics",
+              "Cloud & Edge Forensics",
+              "IoT/IIoT & Vehicular Forensics",
+              "Embedded System & Firmware Forensics",
+              "Blockchain & Cryptocurrency Forensics",
+              "Malware, Multimedia & Deepfake Forensics",
+              "Anti-Forensics, Evidence Recovery & Forensic Automation"
+            ]
+          },
+          {
+            "title": "Automotive, Embedded & IoT Security",
+            "items": [
+              "Automotive Cybersecurity & Software-Defined Vehicle (SDV) Security",
+              "ECU, Firmware & Embedded System Security",
+              "CAN/CAN-FD, UDS & Automotive Ethernet Security",
+              "In-Vehicle Network, Gateway & IDS Security",
+              "V2X, Telematics & Connected Vehicle Security",
+              "Secure Boot, FOTA & Software Update Security",
+              "Hardware, Debug Interface & Side-Channel Security",
+              "Automotive Wireless, EV/Charging & BMS Security",
+              "IoT/IIoT, Edge AI & Cyber-Physical Security"
+            ]
+          },
+          {
+            "title": "Emerging & Cross Domain Technologies",
+            "items": [
+              "AI + Automotive / Embedded Security",
+              "AI + Digital Forensics",
+              "IoT / Automotive + Digital Forensics",
+              "Firmware + Malware Analysis",
+              "Cyber-Physical & Digital Twin Security",
+              "Post-Quantum & Emerging Security Technologies",
+              "Novel Cybersecurity Tools, Frameworks & Methodologies"
+            ]
+          }
+        ],
+        "footnote": "The above topics are indicative and not exhaustive. Interdisciplinary, emerging and novel contributions relevant to cybersecurity, automotive, embedded systems, AI/ML and digital forensics are strongly encouraged."
+      }
     },
     {
       "icon": "ev_station",
       "title": "Electric & Hybrid Vehicles",
-      "text": "Battery management, energy optimisation, charging systems, regenerative braking, and EV safety."
+      "text": "Battery management, energy optimisation, charging systems, regenerative braking, and EV safety.",
+      "topics": {
+        "groups": [
+          {
+            "title": "Battery Technology & Energy Storage",
+            "items": [
+              "Solid-State Batteries: Next-generation solid-state electrolytes vs. traditional liquid lithium-ion batteries.",
+              "Thermal Management Systems: Comparative analysis of liquid, air, and phase-change material cooling methods.",
+              "Battery Degradation Modeling: Machine learning approaches to predicting state-of-health (SoH) and remaining useful life.",
+              "Second-Life Battery Optimization: Repurposing retired EV batteries for stationary grid energy storage."
+            ]
+          },
+          {
+            "title": "Charging Infrastructure & Grid Integration",
+            "items": [
+              "Wireless Dynamic Charging: Inductive charging lanes for in-motion EV charging on highways.",
+              "Vehicle-to-Grid (V2G) Systems: Bi-directional charging frameworks to support grid stability during peak loads.",
+              "Renewable Energy Microgrids: Integrating solar power and localized storage into highway charging hubs.",
+              "Smart Charging Algorithms: AI-driven peak-shaving techniques to minimize fleet charging costs."
+            ]
+          },
+          {
+            "title": "Powertrain & Vehicle Engineering",
+            "items": [
+              "Axial Flux Motors: Design advantages and efficiency gains of axial flux vs. radial flux motors in high-performance EVs.",
+              "Silicon Carbide (SiC) Inverters: Efficiency improvements and weight reduction using wide-bandgap semiconductors.",
+              "Regenerative Braking Optimization: Maximizing kinetic energy recovery in heavy-duty commercial EVs.",
+              "Multi-Speed EV Transmissions: Evaluating the trade-offs between single-speed and multi-speed gearboxes."
+            ]
+          }
+        ]
+      }
     },
     {
       "icon": "precision_manufacturing",
       "title": "Automotive & Allied Domain",
-      "text": "Vehicle dynamics, driver and occupant safety, robotics, smart infrastructure, manufacturing, and related engineering."
+      "text": "Vehicle dynamics, driver and occupant safety, robotics, smart infrastructure, manufacturing, and related engineering.",
+      "topics": {
+        "note": "Topics for poster presentation. Project presentations may include any of these topics or related topics, with a prototype for demonstration.",
+        "groups": [
+          {
+            "title": "Automotive Design & Technology",
+            "items": [
+              "Electric Vehicle (EV) Powertrain Design and Optimization",
+              "Advanced Vehicle Chassis Design",
+              "Lightweight Vehicle Structures",
+              "Aerodynamic Optimization of Passenger Cars",
+              "Design of High-Performance Brake Systems",
+              "Active and Adaptive Suspension Systems",
+              "Advanced Steering Systems and Steer-by-Wire Technology",
+              "Vehicle Crashworthiness and Impact Energy Management",
+              "Design of Foldable/Modular Automotive Components",
+              "Generative Design for Automotive Applications",
+              "Topology Optimization of Lightweight Automotive Parts"
+            ]
+          },
+          {
+            "title": "Automotive Manufacturing",
+            "items": [
+              "Smart Manufacturing for Automotive Components",
+              "Robotics and Automation in Automobile Production",
+              "Collaborative Robots (Cobots) in Automotive Assembly",
+              "Additive Manufacturing of Automotive Components",
+              "3D Printing for Rapid Automotive Prototyping",
+              "Flexible Manufacturing Systems",
+              "Machine Vision for Automotive Quality Inspection",
+              "Automated Assembly Lines",
+              "IoT-Enabled Smart Factories"
+            ]
+          },
+          {
+            "title": "Sustainable & Green Automotive Engineering",
+            "items": [
+              "Sustainable Vehicle Manufacturing",
+              "Circular Economy in the Automotive Industry",
+              "Recycling and Reuse of EV Batteries",
+              "Carbon-Neutral Automotive Manufacturing",
+              "Sustainable Automotive Materials",
+              "Hydrogen Fuel Cell Vehicles",
+              "Hydrogen Internal Combustion Engines",
+              "Alternative Fuels for Transportation",
+              "Biofuels in Automotive Applications",
+              "Waste Heat Recovery in Automotive Engines",
+              "Energy-Efficient Automotive Manufacturing"
+            ]
+          },
+          {
+            "title": "CAE, Simulation & Digital Engineering",
+            "items": [
+              "CFD-Based Aerodynamic Optimization",
+              "FEA-Based Automotive Component Design",
+              "Crash Simulation Using Finite Element Analysis",
+              "Multibody Dynamics Simulation of Vehicle Systems",
+              "NVH Analysis and Optimization",
+              "Thermal Simulation of EV Battery Packs",
+              "Optimization of Automotive Components Using CAE",
+              "AI-Assisted Engineering Design",
+              "Digital Twin for Vehicle Development",
+              "Virtual Prototyping in Automotive Engineering",
+              "Computational Optimization of Suspension Systems"
+            ]
+          },
+          {
+            "title": "Vehicle Dynamics & Safety",
+            "items": [
+              "Electronic Stability Control",
+              "Anti-Lock Braking System (ABS)",
+              "Traction Control Systems",
+              "Active Roll Control",
+              "Tire-Road Interaction and Vehicle Stability",
+              "Vehicle Rollover Prevention",
+              "Automotive Active Safety Systems",
+              "Passive Safety and Airbag Technology",
+              "Pedestrian Protection in Vehicle Design",
+              "Intelligent Tire Technologies",
+              "Vehicle Dynamics Control Using AI"
+            ]
+          }
+        ]
+      }
     },
     {
       "icon": "memory",
       "title": "Software-Defined Vehicles",
-      "text": "Vehicle software architecture, zonal ECUs, over-the-air updates, virtual ECUs, and software validation."
+      "text": "Vehicle software architecture, zonal ECUs, over-the-air updates, virtual ECUs, and software validation.",
+      "topics": {
+        "groups": [
+          {
+            "title": "Software-Defined Vehicle (SDV) Architecture & Platforms",
+            "items": [
+              "Zonal Architectures for Software-Defined Vehicles — Next-generation distributed vehicle architectures",
+              "High-Performance Computing (HPC) Platforms for SDVs — Centralized vehicle computing and workload consolidation",
+              "Service-Oriented Architectures (SOA) in Vehicles — Dynamic software services and communication frameworks",
+              "Adaptive AUTOSAR and SDV Platforms — Software platforms for intelligent vehicle functions",
+              "Vehicle Operating Systems and Middleware — Runtime platforms enabling software-defined functionality"
+            ]
+          },
+          {
+            "title": "Connectivity, Cloud & Vehicle Data",
+            "items": [
+              "Vehicle-to-Cloud and Edge-to-Cloud Integration — Connected vehicle ecosystems and cloud services",
+              "Vehicle Data Platforms and Digital Services — Data-driven and software-enabled mobility solutions",
+              "Vehicle Signal Standardization and Data Brokers — Scalable access to vehicle information",
+              "Software-Defined Connectivity and Telematics — Connected services and remote vehicle management"
+            ]
+          },
+          {
+            "title": "OTA, Deployment & Software Lifecycle",
+            "items": [
+              "Over-the-Air (OTA) and Feature-on-Demand Technologies — Continuous software delivery for vehicles",
+              "DevOps, CI/CD and Software Lifecycle Management for SDVs — Modern automotive software engineering practices",
+              "Virtual ECUs and Software Deployment Frameworks — Efficient development and validation workflows"
+            ]
+          },
+          {
+            "title": "AI & Intelligent SDVs",
+            "items": [
+              "Artificial Intelligence in Software-Defined Vehicles — AI-enabled vehicle capabilities and user experiences",
+              "Edge AI and Intelligent Vehicle Computing — Real-time AI execution within vehicles",
+              "Generative AI for Automotive Applications — Intelligent diagnostics, support and personalization",
+              "AI Agents and Autonomous Software Services — Next-generation intelligent vehicle software"
+            ]
+          },
+          {
+            "title": "Digital Twins, Simulation & Validation",
+            "items": [
+              "Digital Twin Technologies for SDVs — Virtual representations of vehicle systems",
+              "Software-in-the-Loop (SIL) and Hardware-in-the-Loop (HIL) — Simulation-driven vehicle development",
+              "Continuous Validation and Virtual Verification — Scalable testing of software-defined functions",
+              "Model-Based Engineering for SDVs — Design, development and validation methodologies"
+            ]
+          },
+          {
+            "title": "Emerging SDV Technologies",
+            "items": [
+              "Software-Defined Cockpit and Infotainment Systems — Personalized and upgradeable user experiences",
+              "Software-Defined ADAS and Autonomous Functions — Advanced perception, planning and control systems",
+              "Containerization, Virtualization and Hypervisors for SDVs — Flexible deployment of vehicle software",
+              "Open-Source SDV Platforms and Ecosystems — Collaborative automotive software innovation",
+              "Future Mobility and Software-First Vehicle Technologies — Emerging trends in software-defined transportation"
+            ]
+          }
+        ]
+      }
     },
     {
       "icon": "developer_board",
       "title": "Automotive Embedded Systems",
-      "text": "Embedded Systems for Next-Generation Vehicles: real-time embedded control, automotive ECUs, AUTOSAR, microcontrollers, diagnostics, and hardware–software integration."
+      "text": "Embedded Systems for Next-Generation Vehicles: real-time embedded control, automotive ECUs, AUTOSAR, microcontrollers, diagnostics, and hardware–software integration.",
+      "topics": {
+        "groups": [
+          {
+            "title": "Paper presentation topics",
+            "items": [
+              "Software-Defined Vehicles: Architecture, Challenges and Future Directions",
+              "Zonal E/E Architecture for Next-Generation Vehicles",
+              "Edge AI for Intelligent Automotive Embedded Systems",
+              "Automotive Cybersecurity for Connected Vehicles",
+              "AI-Based ADAS and Sensor Fusion",
+              "OTA Updates and Cybersecurity in Software-Defined Vehicles",
+              "Intelligent BMS and AI-Based Battery Health Prediction",
+              "RISC-V-Based Automotive Embedded Systems"
+            ]
+          },
+          {
+            "title": "Poster presentation topics",
+            "items": [
+              "Software-Defined Vehicles (SDV)",
+              "Zonal E/E Architecture for Next-Generation Vehicles",
+              "Edge AI for Intelligent Automotive Systems",
+              "AI-Based Advanced Driver Assistance Systems (ADAS)",
+              "Automotive Cybersecurity and Secure Embedded Systems",
+              "Sensor Fusion for Autonomous and Connected Vehicles",
+              "Secure OTA Updates for Software-Defined Vehicles",
+              "Automotive Ethernet and Next-Generation In-Vehicle Networks",
+              "V2X Communication for Connected Vehicles",
+              "Intelligent Battery Management Systems for Electric Vehicles"
+            ]
+          }
+        ]
+      }
     },
     {
       "icon": "cell_tower",
       "title": "Automotive Communication",
-      "text": "Real-Time AI Inference at the Vehicle/Edge, Real-Time Communication, and Energy-Efficient AI Accelerators: Automotive Ethernet, low-latency networking, V2X, edge AI inference, communication-aware scheduling, and energy-efficient AI acceleration."
+      "text": "Real-Time AI Inference at the Vehicle/Edge, Real-Time Communication, and Energy-Efficient AI Accelerators: Automotive Ethernet, low-latency networking, V2X, edge AI inference, communication-aware scheduling, and energy-efficient AI acceleration.",
+      "topics": {
+        "groups": [
+          {
+            "title": "Project titles (with objectives)",
+            "items": [
+              "AI-Enabled V2X Collision Avoidance — Design an edge AI framework that processes vehicle and roadside sensor data locally to generate collision warnings with ultra-low communication latency",
+              "Energy-Efficient AI Accelerators for Autonomous Driving — Develop a lightweight AI accelerator architecture that reduces power consumption while maintaining real-time object detection accuracy in autonomous vehicles.",
+              "Intelligent Automotive Network Traffic Management — Implement an AI-enabled CAN/Ethernet gateway that dynamically prioritizes safety-critical messages during network congestion.",
+              "Cooperative Perception Through V2V Communication — Create a system where multiple vehicles share sensor information through V2V communication to improve situational awareness beyond line-of-sight obstacles.",
+              "Edge AI for Predictive Vehicle Maintenance — Develop an edge AI solution that continuously monitors vehicle communication networks and predicts component failures before breakdown occurs.",
+              "Low-Power AI Accelerators for ADAS — Design and evaluate a hardware accelerator optimized for lane detection, pedestrian recognition, and traffic sign identification in real time.",
+              "AI-Assisted Automotive Ethernet Networks — Investigate AI-assisted scheduling and routing techniques to enhance bandwidth utilization and reduce latency in Automotive Ethernet networks.",
+              "Federated Learning for Connected Vehicles — Build a privacy-preserving edge AI platform where vehicles collaboratively train AI models without transmitting raw sensor data to the cloud.",
+              "AI-Based Cybersecurity for Automotive Networks — Develop a real-time intrusion detection system that identifies malicious messages and anomalies in CAN bus and Automotive Ethernet communications.",
+              "Energy-Aware Edge AI for Electric Vehicles — Design a power-optimized AI processing unit that balances computational performance and battery consumption in electric vehicles.",
+              "Smart V2I Traffic Signal Communication — Implement an intelligent communication system enabling vehicles to receive traffic signal information and optimize speed profiles for reduced fuel consumption.",
+              "Multi-Agent AI for Connected Autonomous Vehicles — Develop a distributed edge AI framework where vehicles cooperate through V2X communication to optimize lane merging, platooning, and intersection crossing.",
+              "Hardware-Software Co-Design for Automotive AI — Explore co-optimization techniques between software algorithms and specialized AI hardware to achieve real-time automotive decision making.",
+              "Edge-Based Sensor Fusion for Autonomous Driving — Design an edge-based AI system that fuses LiDAR, radar, camera, and GPS data to improve perception accuracy while minimizing communication overhead.",
+              "Green AI for Sustainable Automotive Computing — Investigate model compression, quantization, and accelerator-based inference techniques to achieve sustainable AI deployment in future vehicles."
+            ]
+          },
+          {
+            "title": "Research poster titles",
+            "items": [
+              "Edge AI for Safety-Critical Vehicle Intelligence",
+              "Power-Efficient AI Accelerators for Autonomous Vehicles",
+              "Real-Time V2X for Smart Transportation",
+              "Energy-Efficient Edge Intelligence for Autonomous Driving",
+              "Cooperative AI Perception in Connected Vehicles",
+              "Real-Time AI for Automotive Network Security",
+              "Privacy-Preserving Learning in Connected Vehicles",
+              "Low-Latency Hardware Acceleration for Automotive AI",
+              "AI-Driven Vehicle-Edge-Cloud Traffic Management",
+              "Green AI: Performance, Safety, and Sustainability in Vehicles"
+            ]
+          }
+        ]
+      }
     }
   ],
   "fees": [
@@ -170,7 +626,28 @@
             "6301033218"
           ]
         }
-      ]
+      ],
+      "details": {
+        "dates": "12 Feb 2027: registration, vehicle inspection, mapping and practice · 13–14 Feb 2027: main event",
+        "problem": "Design and develop an autonomous mini car capable of real-time perception, localization, path planning, obstacle avoidance, and safe navigation on a predefined racing track.",
+        "points": [
+          "Team size: 2–6 members; one faculty or industry mentor may assist as an advisor.",
+          "Vehicle: any chassis (2WD or 4WD); all computation must run on an onboard processor (e.g., Jetson, Intel NUC, Raspberry Pi).",
+          "Sensors: any 2D/3D LiDAR and camera; IMUs, encoders and custom ESCs allowed; indoor GPS systems prohibited.",
+          "Power: one brushless DC motor and at most one 4S battery for the motor.",
+          "Round 1 (13 Feb): Speed & Reliability Challenge – a 5-minute heat with as many clean laps as possible.",
+          "Round 2 (13 Feb): Static Obstacle Avoidance – 5 laps around fixed obstacles, with time penalties.",
+          "Round 3 (14 Feb): One-on-One Race – bracket seeded by points scored so far.",
+          "Vehicles must pass a safety and technical inspection before competing."
+        ],
+        "links": [
+          {
+            "label": "Rulebook (PDF)",
+            "url": "docs/autonomous-mini-car-racing-rulebook.pdf",
+            "icon": "picture_as_pdf"
+          }
+        ]
+      }
     },
     {
       "id": "hackathon",
@@ -188,7 +665,13 @@
             "9951696086"
           ]
         }
-      ]
+      ],
+      "details": {
+        "dates": "Starts at 10:00 AM on 12 Feb 2027",
+        "problem": "Build a working embedded solution through a time-bound hardware–software challenge, in collaboration with Microchip. The problem statement will be announced soon.",
+        "points": [],
+        "links": []
+      }
     },
     {
       "id": "ctf",
@@ -218,7 +701,32 @@
             "8074150472"
           ]
         }
-      ]
+      ],
+      "details": {
+        "dates": "Round 1 deadline: 15 Jan 2027, 11:59 PM IST · Grand Finale: 10 AM 13 Feb – 10 AM 14 Feb 2027 (online)",
+        "problem": "HackArena is organised by the Penetration Testing Centre (PTC) with ARAI and is conducted fully online, including the Grand Finale. Challenges cover web security, cryptography, digital forensics, reverse engineering, OSINT, network security and binary exploitation.",
+        "points": [
+          "Open to all participants aged 18 or above; a participant can belong to only one team.",
+          "Team size: 1–3 members, with one team lead as the single point of contact.",
+          "Round 1: choose your own cybersecurity problem statement and submit a presentation (PPT/PPTX, max 5 slides) by 15 Jan 2027, 11:59 PM IST.",
+          "Round 1 judging: problem clarity (20), relevance and impact (20), approach (30), feasibility (20), presentation (10).",
+          "Round 1 results: 20 Jan 2027 · Grand Finale registration for shortlisted teams: 21–31 Jan 2027.",
+          "Grand Finale: build and demonstrate your solution online over 24 hours; every team member must attend.",
+          "Open-source, licensed third-party tools, personal hardware and AI assistants are allowed if listed in the submission."
+        ],
+        "links": [
+          {
+            "label": "Rulebook (PDF)",
+            "url": "docs/hackarena-rulebook.pdf",
+            "icon": "picture_as_pdf"
+          },
+          {
+            "label": "Round 1 submission form",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSdZDUoOiHDjuISFJRMzhpypRJynzWA1cyVKPrqrcVlIGhN1pg/viewform?usp=header",
+            "icon": "upload_file"
+          }
+        ]
+      }
     },
     {
       "id": "vr",
@@ -242,7 +750,19 @@
             "7708285344"
           ]
         }
-      ]
+      ],
+      "details": {
+        "dates": "Event on 13–14 Feb 2027",
+        "problem": "Training autonomous vehicles exclusively using real-world data can be expensive, time-consuming and potentially unsafe. Certain scenarios, such as sudden obstacles, unusual traffic conditions or emergency situations, are also difficult to reproduce consistently in the real world. Simulation provides an opportunity to create controlled and repeatable environments in which autonomous driving models can be trained and tested before being deployed in the physical world. However, a key challenge is the transfer of learning from simulation to reality.",
+        "points": [],
+        "links": [
+          {
+            "label": "Guidelines",
+            "url": "https://docs.google.com/document/d/1yPS4_fzq8ZHYXQKzOvwm1BZo1Eq2qKy_/edit?usp=sharing&ouid=103592914195431977905&rtpof=true&sd=true",
+            "icon": "description"
+          }
+        ]
+      }
     },
     {
       "id": "project",
@@ -320,7 +840,13 @@
             "8096375215"
           ]
         }
-      ]
+      ],
+      "details": {
+        "dates": "13–14 Feb 2027",
+        "problem": "Present a project or poster under any of the eight AUTOwn'26 tracks. Each track has its own list of suggested topics – see \"View topics\" in the Tracks section.",
+        "points": [],
+        "links": []
+      }
     },
     {
       "id": "paper",
@@ -398,7 +924,13 @@
             "8096375215"
           ]
         }
-      ]
+      ],
+      "details": {
+        "dates": "13–14 Feb 2027",
+        "problem": "Present a paper under any of the eight AUTOwn'26 tracks. Each track has its own list of suggested topics – see \"View topics\" in the Tracks section.",
+        "points": [],
+        "links": []
+      }
     },
     {
       "id": "ws-drone",
@@ -416,7 +948,13 @@
             "9951696086"
           ]
         }
-      ]
+      ],
+      "details": {
+        "dates": "12 Feb 2027, 10:00 AM – 5:00 PM",
+        "problem": "Introduction to drone systems, sensing, navigation, flight control, and autonomous applications.",
+        "points": [],
+        "links": []
+      }
     },
     {
       "id": "ws-cyber",
@@ -434,7 +972,13 @@
             "7338824114"
           ]
         }
-      ]
+      ],
+      "details": {
+        "dates": "Date to be announced",
+        "problem": "Bosch-led live, hands-on skill development workshop on emerging automotive cybersecurity trends, AI security, enterprise security, automotive threats and industry best practices. Topics will be finalised soon.",
+        "points": [],
+        "links": []
+      }
     }
   ],
   "registration": {
@@ -581,32 +1125,42 @@
   },
   "speakers": [
     {
-      "name": "Speaker to be announced",
-      "role": "Industry Expert Talk",
-      "org": "",
-      "photo": "",
-      "link": ""
+      "name": "Mr. Manoj Desai",
+      "role": "Chief Information Security Officer",
+      "org": "Automotive Research Association of India (ARAI), Pune",
+      "photo": "assets/images/speakers/manoj-desai.jpg",
+      "bio": "Manoj Desai is the Chief Information Security Officer at the Automotive Research Association of India (ARAI), where he leads information security for one of India's foremost automotive research, testing and certification organisations. He brings experience across automotive technology, engineering and cybersecurity, and has previously served as Deputy Director at ARAI.",
+      "highlights": [
+        "Chief Information Security Officer, ARAI, Pune",
+        "Former Deputy Director, ARAI",
+        "Speaker on global automotive cybersecurity standards and Indian regulations: ISO/SAE 21434, UNECE WP.29 and AIS-189/190",
+        "Works at the intersection of automotive engineering and vehicle cybersecurity"
+      ],
+      "link": "https://www.linkedin.com/in/manojdesaipune"
     },
     {
-      "name": "Speaker to be announced",
-      "role": "Industry Expert Talk",
-      "org": "",
-      "photo": "",
-      "link": ""
+      "name": "Mr. Agnidipta Sarkar",
+      "role": "Vice President, CISO Advisory & Chief Evangelist",
+      "org": "ColorTokens",
+      "photo": "assets/images/speakers/agnidipta-sarkar.jpg",
+      "bio": "Agnidipta Sarkar leads the CISO Advisory programme at ColorTokens, helping CISOs, CXOs and boards build cyber defence, digital resilience and zero-trust security. A cybersecurity evangelist with over three decades of experience, he has worked as an auditor, consultant, practice leader, risk officer and CISO.",
+      "highlights": [
+        "Vice President, CISO Advisory & Chief Evangelist, ColorTokens",
+        "Former Group CISO, Biocon",
+        "Former Director – Cybersecurity, CMS IT Services; earlier roles with HP, HPE, DXC, HCL and Wipro",
+        "Leading a panel to publish the first digital resilience standard for the Bureau of Indian Standards",
+        "Contributor to ISO, BCI and CSA standards work; speaker at Gartner, IDC, EC-Council and ISMG forums"
+      ],
+      "link": "https://www.linkedin.com/in/agnidipta"
     },
     {
-      "name": "Speaker to be announced",
-      "role": "Technical Session",
+      "name": "More speakers",
+      "role": "To be announced",
       "org": "",
+      "bio": "",
       "photo": "",
-      "link": ""
-    },
-    {
-      "name": "Speaker to be announced",
-      "role": "Technical Session",
-      "org": "",
-      "photo": "",
-      "link": ""
+      "link": "",
+      "placeholder": true
     }
   ],
   "schedule": [
@@ -825,5 +1379,6 @@
         "caption": "AI and mobility workshop"
       }
     ]
-  }
+  },
+  "_speakers_help": "Speaker photos: put the image (square JPG/PNG, about 400x400) in frontend/assets/images/speakers/ and set \"photo\": \"assets/images/speakers/<file>\"."
 }

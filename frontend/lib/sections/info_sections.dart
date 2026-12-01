@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/info_dialogs.dart';
 
 // ───────────────────────── About ─────────────────────────
 class AboutSection extends StatelessWidget {
@@ -171,7 +172,7 @@ class TracksSection extends StatelessWidget {
       eyebrow: 'Project and Poster Presentation Tracks',
       title: 'Eight tracks to present your work',
       subtitle: 'Participants may submit projects or papers under the following tracks. '
-          'Detailed submission guidelines will be issued separately.',
+          'Click "View topics" on a track to see its suggested topics.',
       child: ResponsiveGrid(
         minItemWidth: 340,
         children: [
@@ -193,6 +194,18 @@ class TracksSection extends StatelessWidget {
                         style: bodyStyle(16.5, color: _accents[i % _accents.length], weight: FontWeight.w700)),
                     const SizedBox(height: 6),
                     Text(tracks[i]['text'] ?? '', style: bodyStyle(14, color: AppColors.onDarkMuted)),
+                    if (tracks[i]['topics'] != null) ...[
+                      const SizedBox(height: 10),
+                      TextButton.icon(
+                        style: TextButton.styleFrom(
+                          foregroundColor: _accents[i % _accents.length],
+                          padding: EdgeInsets.zero,
+                        ),
+                        onPressed: () => showTrackTopics(context, tracks[i]),
+                        icon: const Icon(Icons.list_alt_outlined, size: 18),
+                        label: const Text('View topics'),
+                      ),
+                    ],
                   ]),
                 ),
               ]),
@@ -208,55 +221,45 @@ class SpeakersSection extends StatelessWidget {
   const SpeakersSection({super.key, required this.speakers});
   final List<Json> speakers;
 
-  String _initials(String name) {
-    final parts = name.split(' ').where((p) => p.isNotEmpty && p[0].toUpperCase() == p[0]).take(2);
-    final s = parts.map((p) => p[0]).join();
-    return s.isEmpty ? '?' : s;
-  }
-
   @override
   Widget build(BuildContext context) {
     return Section(
       eyebrow: 'Speakers',
       title: 'Panel discussions & expert talks',
       subtitle: 'Insights from industry experts through engaging panel discussions and technical sessions. '
-          'Speakers will be announced soon.',
+          'More speakers will be announced soon.',
       child: ResponsiveGrid(
-        minItemWidth: 240,
+        minItemWidth: 280,
         children: [
           for (final s in speakers)
-            HoverCard(
-              child: Column(children: [
-                Container(
-                  width: 104,
-                  height: 104,
-                  padding: const EdgeInsets.all(3),
-                  decoration: const BoxDecoration(
-                    shape: BoxShape.circle,
-                    gradient: SweepGradient(colors: [AppColors.yellow, AppColors.sky, AppColors.stripeRed, AppColors.yellow]),
-                  ),
-                  child: CircleAvatar(
-                    backgroundColor: AppColors.primary,
-                    backgroundImage: (s['photo'] ?? '').toString().isNotEmpty ? NetworkImage(s['photo']) : null,
-                    child: (s['photo'] ?? '').toString().isEmpty
-                        ? Text(_initials(s['name'] ?? ''), style: displayStyle(26, color: Colors.white))
-                        : null,
-                  ),
+            MouseRegion(
+              cursor: s['placeholder'] == true ? MouseCursor.defer : SystemMouseCursors.click,
+              child: GestureDetector(
+                onTap: s['placeholder'] == true ? null : () => showSpeakerProfile(context, s),
+                child: HoverCard(
+                  child: Column(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
+                    Column(mainAxisSize: MainAxisSize.min, children: [
+                      SpeakerAvatar(speaker: s, size: 110),
+                      const SizedBox(height: 16),
+                      Text(s['name'] ?? '', textAlign: TextAlign.center,
+                          style: bodyStyle(17, color: AppColors.primary, weight: FontWeight.w700)),
+                      const SizedBox(height: 2),
+                      Text(s['role'] ?? '', textAlign: TextAlign.center,
+                          style: bodyStyle(14, color: AppColors.red, weight: FontWeight.w600)),
+                      if ((s['org'] ?? '').toString().isNotEmpty)
+                        Text(s['org'], textAlign: TextAlign.center, style: bodyStyle(13.5, color: AppColors.primary)),
+                    ]),
+                    if (s['placeholder'] != true) ...[
+                      const SizedBox(height: 14),
+                      OutlinedButton.icon(
+                        onPressed: () => showSpeakerProfile(context, s),
+                        icon: const Icon(Icons.person_outline, size: 18),
+                        label: const Text('View profile'),
+                      ),
+                    ],
+                  ]),
                 ),
-                const SizedBox(height: 16),
-                Text(s['name'] ?? '', textAlign: TextAlign.center,
-                    style: bodyStyle(16, color: AppColors.primary, weight: FontWeight.w700)),
-                const SizedBox(height: 2),
-                Text(s['role'] ?? '', textAlign: TextAlign.center, style: bodyStyle(13.5, color: AppColors.red)),
-                if ((s['org'] ?? '').toString().isNotEmpty)
-                  Text(s['org'], textAlign: TextAlign.center, style: bodyStyle(13.5)),
-                if ((s['link'] ?? '').toString().isNotEmpty)
-                  TextButton.icon(
-                    onPressed: () => openUrl(s['link']),
-                    icon: const Icon(Icons.open_in_new, size: 16),
-                    label: const Text('Profile'),
-                  ),
-              ]),
+              ),
             ),
         ],
       ),
