@@ -90,6 +90,7 @@ Future<void> showEventDetails(BuildContext context, Json event, {VoidCallback? o
   final d = (event['details'] ?? <String, dynamic>{}) as Json;
   final points = (d['points'] as List? ?? []).map((e) => e.toString()).toList();
   final links = listOf(d['links']);
+  final sections = listOf(d['sections']);
   final coords = listOf(event['coordinators']);
   return showDialog(
     context: context,
@@ -111,6 +112,10 @@ Future<void> showEventDetails(BuildContext context, Json event, {VoidCallback? o
               ),
             ]),
           ),
+        if ((d['challenge'] ?? '').toString().isNotEmpty) ...[
+          const SizedBox(height: 14),
+          Text(d['challenge'], style: bodyStyle(16, color: AppColors.primary, weight: FontWeight.w700)),
+        ],
         if ((d['problem'] ?? '').toString().isNotEmpty) ...[
           _heading(event['category'] == 'Workshop' ? 'About the workshop' : 'Problem statement'),
           Text(d['problem'], style: bodyStyle(15, color: AppColors.text)),
@@ -118,6 +123,16 @@ Future<void> showEventDetails(BuildContext context, Json event, {VoidCallback? o
         if (points.isNotEmpty) ...[
           _heading('Key rules & format'),
           for (final p in points) _bullet(p),
+        ],
+        for (final sec in sections) ...[
+          _heading(sec['title'] ?? ''),
+          if ((sec['text'] ?? '').toString().isNotEmpty) Text(sec['text'], style: bodyStyle(14.5, color: AppColors.text)),
+          for (final item in (sec['items'] as List? ?? [])) _bullet(item.toString()),
+          if ((sec['note'] ?? '').toString().isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.only(top: 4),
+              child: Text(sec['note'], style: bodyStyle(13, color: AppColors.muted)),
+            ),
         ],
         _heading('Fee'),
         Text(event['fee'] ?? '', style: bodyStyle(15, color: AppColors.primary, weight: FontWeight.w700)),

@@ -732,7 +732,7 @@
       "id": "vr",
       "icon": "view_in_ar",
       "title": "VR Simulator for Autonomous Vehicles",
-      "text": "Build a VR simulator to safely train and test autonomous vehicles before real-world deployment.",
+      "text": "Build a VR-based simulator to train an autonomous driving model, then validate it on a real autonomous vehicle — \"Train in Virtual. Test in Reality.\"",
       "partner": "",
       "fee": "₹1,500 per team",
       "team": true,
@@ -753,13 +753,97 @@
       ],
       "details": {
         "dates": "Event on 13–14 Feb 2027",
-        "problem": "Training autonomous vehicles exclusively using real-world data can be expensive, time-consuming and potentially unsafe. Certain scenarios, such as sudden obstacles, unusual traffic conditions or emergency situations, are also difficult to reproduce consistently in the real world. Simulation provides an opportunity to create controlled and repeatable environments in which autonomous driving models can be trained and tested before being deployed in the physical world. However, a key challenge is the transfer of learning from simulation to reality.",
-        "points": [],
+        "challenge": "VR-Based Autonomous Vehicle Simulation and Real-World Validation — \"Train in Virtual. Test in Reality.\"",
+        "problem": "Design and develop an immersive VR-based simulation and training environment for autonomous vehicles. Your solution should let you train and refine an autonomous driving model in a virtual environment, expose it to a variety of driving scenarios, and then validate the trained model on a real autonomous vehicle, following a Simulate → Train → Test → Validate approach.\n\nTraining autonomous vehicles only on real-world data is expensive, time-consuming and potentially unsafe, and scenarios such as sudden obstacles, unusual traffic or emergencies are hard to reproduce. Simulation offers controlled, repeatable environments, but the key challenge is transferring what is learned in simulation to reality.\n\nKey question: How can a VR/simulation-based training environment be designed to train an autonomous driving model and enable it to perform effectively when tested on a real autonomous vehicle?",
+        "points": [
+          "Pipeline to demonstrate: Virtual Environment → Data/Scenario Generation → Model Training → Simulation Testing → Real Vehicle Testing → Performance Evaluation.",
+          "The simulator must include a training mode; no specific AI/ML architecture is mandated, but you should justify your approach.",
+          "Test the model on simulated scenarios that differ from the training scenarios, to show generalisable behaviour.",
+          "Deploy the trained model on the competition-provided or approved autonomous vehicle and test it in a controlled environment.",
+          "Explain how your solution minimises the sim-to-real gap.",
+          "Open-source frameworks, public datasets and your own software may be used, subject to competition rules."
+        ],
+        "sections": [
+          {
+            "title": "What your solution should do",
+            "items": [
+              "Create or configure virtual driving environments",
+              "Generate different traffic and road scenarios",
+              "Collect relevant simulated sensor/data inputs",
+              "Train or fine-tune an autonomous driving model using the generated data",
+              "Test the trained model within the virtual environment",
+              "Evaluate the model against predefined performance parameters",
+              "Transfer the trained model or relevant components to the physical autonomous vehicle",
+              "Test the model in a controlled real-world environment",
+              "Compare simulation performance with real-world performance",
+              "Analyse the differences and identify opportunities for further improvement"
+            ]
+          },
+          {
+            "title": "Virtual environment may include",
+            "text": "Roads and lanes, intersections, vehicles, pedestrians, traffic signals, road signs, obstacles, parking areas, different road layouts and variable environmental conditions. Dynamic and unpredictable scenarios are encouraged."
+          },
+          {
+            "title": "Example scenarios",
+            "text": "Lane following, lane changing, turning at intersections, obstacle avoidance, pedestrian crossing, a vehicle suddenly entering the lane, emergency braking, traffic signal changes, road diversions, reduced visibility and different traffic densities. You may propose more."
+          },
+          {
+            "title": "Training approaches you may use",
+            "text": "Supervised, reinforcement or imitation learning, computer vision, deep learning, sensor fusion or other suitable AI/ML approaches."
+          },
+          {
+            "title": "Suggested simulation evaluation parameters",
+            "text": "Lane-following accuracy, obstacle detection, collision avoidance, navigation accuracy, response time, driving stability, decision-making accuracy, completion rate and number of interventions required."
+          },
+          {
+            "title": "Real-world validation may include",
+            "text": "Lane following, obstacle detection and avoidance, navigation, stop/go decisions, pedestrian or object detection, controlled intersection movement and response to unexpected obstacles."
+          },
+          {
+            "title": "The sim-to-real gap",
+            "text": "Differences can come from lighting, sensor noise, camera characteristics, vehicle dynamics, environmental variability, simulated vs real objects, road surface, sensor positioning, and latency/processing constraints. Possible approaches: domain randomisation, real-world data calibration, sensor noise modelling, transfer learning, real-world fine-tuning, data augmentation and hybrid simulation/real-world training."
+          },
+          {
+            "title": "Evaluation (suggested weights)",
+            "items": [
+              "Innovation and originality — 15%",
+              "VR/simulation environment — 15%",
+              "Training methodology — 20%",
+              "Simulation performance — 15%",
+              "Sim-to-real transfer — 15%",
+              "Real vehicle performance — 15%",
+              "Presentation and documentation — 5%"
+            ],
+            "note": "The organisers may modify the evaluation criteria depending on the final competition structure."
+          },
+          {
+            "title": "Deliverables",
+            "items": [
+              "VR/simulation environment demonstrating the proposed scenarios",
+              "Training pipeline using simulated data",
+              "Trained model and deployment components",
+              "Simulation test results",
+              "Deployment on the designated autonomous vehicle (subject to compatibility and safety)",
+              "Real-world test results",
+              "Sim-to-real analysis comparing simulated and real-world performance, with reasons for differences",
+              "Technical documentation: architecture, tech stack, data generation, training method, model, scenarios, evaluation, deployment, limitations and future work",
+              "Live demonstration of the full workflow: Train → Simulate → Deploy → Drive → Evaluate"
+            ]
+          },
+          {
+            "title": "Safety",
+            "items": [
+              "Real-world testing only in a controlled environment under organiser supervision",
+              "The vehicle must have a human-intervention / emergency-stop mechanism",
+              "No testing on uncontrolled public roads; organisers may stop any test that presents a safety risk"
+            ]
+          }
+        ],
         "links": [
           {
-            "label": "Guidelines",
-            "url": "https://docs.google.com/document/d/1yPS4_fzq8ZHYXQKzOvwm1BZo1Eq2qKy_/edit?usp=sharing&ouid=103592914195431977905&rtpof=true&sd=true",
-            "icon": "description"
+            "label": "Competition guidelines (PDF)",
+            "url": "docs/vr-simulator-competition-guidelines.pdf",
+            "icon": "picture_as_pdf"
           }
         ]
       }
